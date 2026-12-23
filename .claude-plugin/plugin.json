@@ -1,0 +1,8 @@
+{
+  "name": "pcb-embedded-engineer",
+  "version": "1.0.0",
+  "description": "Specialist skills for PCB design from 2 to 8 layers and flex, JLCPCB manufacturing, ordering, assembly, firmware and device software.",
+  "author": { "name": "CHIPLER", "url": "https://chipler.net" },
+  "license": "MIT",
+  "keywords": ["pcb", "kicad", "jlcpcb", "schematic", "firmware", "embedded"]
+}

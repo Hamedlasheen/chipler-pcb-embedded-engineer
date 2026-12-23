@@ -1,0 +1,23 @@
+(version 1)
+
+# JLCPCB limits, 2-layer flex
+# Read from https://jlcpcb.com/capabilities/flex-pcb-capabilities on 2026-12-23. Read the page again before an order.
+#
+# Save this file beside the board under the board's own name: my_flex.kicad_dru
+# Set these minimums in Board Setup > Constraints. A custom rule would override your net classes, so they are not repeated here:
+#   Minimum through hole              0.15 mm
+#   Minimum annular width             0.10 mm
+# These two rules replace the net class value for the pairs they name. Raise them when your net class asks for more.
+# Track, gap and edge distance depend on the copper weight: take them from the page for the weight you order.
+
+(rule "JLC_flex_ring_to_track"
+	# the ring lifts first when the cable bends
+	(condition "A.Type == 'Via' && B.Type == 'Track'")
+	(constraint clearance (min 0.10mm))
+)
+
+(rule "JLC_flex_open_pad_to_track"
+	# the coverlay opening is wider than the pad and must not expose the next track
+	(condition "A.Type == 'Pad' && B.Type == 'Track'")
+	(constraint clearance (min 0.15mm))
+)

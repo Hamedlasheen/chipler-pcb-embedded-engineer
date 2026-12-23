@@ -1,0 +1,12 @@
+{
+  "name": "chipler",
+  "description": "PCB and embedded engineering skills by CHIPLER",
+  "owner": { "name": "CHIPLER", "url": "https://chipler.net" },
+  "plugins": [
+    {
+      "name": "pcb-embedded-engineer",
+      "source": "./",
+      "description": "Specialist skills for PCB design, manufacturing, assembly, firmware and device software."
+    }
+  ]
+}
